@@ -7,9 +7,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:934833496457:android:c45225d985b208f40c4158",
+        "mobilesdk_app_id": "1:934833496457:android:12d5038e9de1d9d10c4158",
         "android_client_info": {
-          "package_name": "com.aiger2569.domainmauth"
+          "package_name": "com.aiger2569.domainauth"
         }
       },
       "oauth_client": [
