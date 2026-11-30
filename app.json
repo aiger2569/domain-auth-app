@@ -18,7 +18,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.aiger2569.domainauth"
+      "package": "com.aiger2569.domainauth",
+      "googleServicesFile": "./google-services.json"
     },
     "web": {
       "output": "single",

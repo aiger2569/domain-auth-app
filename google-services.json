@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "934833496457",
+    "project_id": "domain-auth-app-e3b71",
+    "storage_bucket": "domain-auth-app-e3b71.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934833496457:android:c45225d985b208f40c4158",
+        "android_client_info": {
+          "package_name": "com.aiger2569.domainmauth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "934833496457-0alvtvk7dbllrpmni35hn2ktq5vj29ul.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJ07oQToXG9Tk7AwEUla2vuRvgtJxBg-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "934833496457-0alvtvk7dbllrpmni35hn2ktq5vj29ul.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
