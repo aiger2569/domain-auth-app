@@ -1,0 +1,12 @@
+[build]
+  command = "npx expo export -p web --clear"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# Every address loads the app, so refreshing /dashboard works
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

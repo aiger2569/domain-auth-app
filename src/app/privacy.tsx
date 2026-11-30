@@ -5,8 +5,8 @@ import { Card } from "../components/Card";
 import { useAuth } from "../features/auth/AuthProvider";
 import { colors } from "../theme";
 
-// Replace this before submitting
-const CONTACT_EMAIL = "your-email@example.com";
+// Data removal requests go to this address
+const CONTACT_EMAIL = "povertypixels@gmail.com";
 
 const SECTIONS = [
   {
